@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BSE Live Market Tracker</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+    <h1>BSE Live Market Tracker</h1>
+    <h2>Top Equity Gainers</h2>
+
+    <button id="refresh-button">
+        Refresh Data
+    </button>
+
+    <p id="status"></p>
+
+    <p>Total Records: <span id="total">0</span></p>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Security Code</th>
+                <th>Company Name / Symbol</th>
+                <th>Current Price (₹)</th>
+                <th>Percentage Change (%)</th>
+            </tr>
+        </thead>
+
+        <tbody id="market-data">
+        </tbody>
+    </table>
+
+    <script src="/static/script.js"></script>
+
+</body>
+</html>
